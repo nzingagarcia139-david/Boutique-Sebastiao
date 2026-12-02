@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boutique Sebastião</title>
+  
+  <style>
+    .tabua{
+      box-shadow: 0 0 30px;
+      text-align:center;
+      place-items:center;
+      color:#FFFFFF;
+      background-color:#918267;
+    }
+   h4{
+      background-color:#20C320;
+      border-radius:50px;
+      width:205px ;
+      font-size:25px ;
+      margin:0 auto;
+    }
+    h3{
+      background-color:#000000;
+      color:#C30404;
+      border-radius:50px ;
+      width:305px ;
+      margin: 0 auto;
+    }
+    .capa{
+      border-radius:50%;
+      
+    }
+    
+    img{
+      width:180px ;
+      height:180px;
+    }
+    h1{
+      color:#DAC60C;
+    }
+    
+  </style>
+</head>
+
+<body>
+  <div class="tabua">
+ <div>
+    <img  class="capa" src="https://i.ibb.co/QF8B701W/Screenshot-20261130-175722-Lite.jpg" alt="">
+      <h1>Boutique Sebastião</h1>
+ </div>
+ <h2>Na Boutique Sebastião, temos todos os tipos de estilos de roupas  De alta qualidade e elegante, desde moda : <u> África,Americana,Europeia & Asiática.</u></h2>
+  
+   <div>
+   <img src="https://i.ibb.co/N6LzdfcJ/1796056904890.jpg" alt="">
+    <img src="https://i.ibb.co/TMhR4WPV/1796057431324.jpg" alt="">
+    
+    <img src="https://i.ibb.co/hbSj4yN/20261201-221827.jpg" alt="">
+   </div> <br>
+  
+   <div>
+  <img src="https://i.ibb.co/Ngft8zSP/20261201-174515.jpg" alt="">
+  
+    <img src="https://i.ibb.co/gZP7S3Sf/20261201-174926.jpg" alt="">
+    
+    <img src="https://i.ibb.co/cKT3qfVN/20261201-175024.jpg" alt="">
+   </div> <br>
+  
+   <div>
+    <img src="https://i.ibb.co/yFsCBRmJ/20261201-175852.jpg"  alt="">
+    
+    <img src="https://i.ibb.co/r2Rn7MfB/20261201-180050.jpg" alt="">
+   </div>
+   
+  <h2>Tudo isso e muito mais na nossa Boutique.Não perca tempo vem já na nossa Boutique porque,O sucesso não se compra se conquista ⛳🥇</h2>
+  <h2>Fazemos entrega ao domicílio🛵,tudo surge na base da conversa</h2>
+  
+    <h3>Para mais informações  Liga📞: <br> 956085682 / 928944814</h3>
+  
+  <h4>
+  <a href="https://wa.me/244928944814?text=saudações%20Boutique%20Sebastião,%20Gostaria%20de%20obter%20mais%20informações%20sobre%20os%20vossos%20produto,%20agradeceria%20se%20me%20invia-se%20mais%20imagens%20dos%20produto%20disponiveis%20e%20a%20localizição%20exata,%20de%20onde%20podemos%20nos%20encontramos" target="_blank"> ❄ Falar por WhatsApp </a>
+  </h4>
+   </div>
+</body>
+
+</html>
